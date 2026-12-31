@@ -1,4 +1,6 @@
 > **Note:** To access all shared projects, get information about environment setup, and view other guides, please visit [Explore-In-HMOS Index](https://github.com/Explore-In-HMOS/hmos-index).
+>
+> **Catalog:** See this project with related samples on the [catalog website](https://explore-in-hmos.github.io/projects/how-to-implement-adaptive-haptics/), or [browse all samples](https://explore-in-hmos.github.io/).
 
 # How to Implement Adaptive Haptics with Fallback on HarmonyOS Wearables
 
